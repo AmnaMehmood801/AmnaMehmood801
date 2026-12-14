@@ -23,9 +23,6 @@
 | [LocalServe](https://github.com/AmnaMehmood801/LocalServe) | Local services marketplace for Samundri, Pakistan | React, TypeScript, Supabase |
 | [Streamly](https://github.com/AmnaMehmood801/Streamly) | Responsive Netflix-inspired landing page | HTML, CSS |
 | [VESPER](https://github.com/AmnaMehmood801/VESPER) | Quiet luxury fashion landing page, fully responsive and dependency-free | HTML, CSS, JavaScript |
-| [NEXORA](https://github.com/AmnaMehmood801/NEXORA) | Landing page project | HTML |
-| [NOVA-Studio](https://github.com/AmnaMehmood801/NOVA-Studio) | Studio landing page project | HTML |
-
 ## 🌱 Currently learning
 - TypeScript, React and Next.js
 - Full-stack development: databases, SQL, authentication
